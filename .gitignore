@@ -1,0 +1,50 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / type / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Local runtime artifacts
+# runtime_assets/zigpy.db
+# runtime_assets/bulbs.json
+# runtime_assets/coordinator_backup.json
+# runtime_assets/config.engine.yaml
+# runtime_assets/logs/
+
+old/
+
+# Discovery cache
+runtime_assets/.bulb_engine_target_cache.json

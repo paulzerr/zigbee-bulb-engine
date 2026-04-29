@@ -6,7 +6,7 @@ This directory is for direct engine runtime artifacts copied from the provisioni
 - `bulbs.json`
 - optional `coordinator_backup.json`
 - generated `config.engine.yaml`
-- `simple_engine_defaults.json` is stored in `bulb_engine/` (not here)
+- `bulb_engine_defaults.json` is stored in `bulb_engine/` (not here)
 
 To populate these files after provisioning, run:
 

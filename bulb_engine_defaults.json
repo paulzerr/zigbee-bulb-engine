@@ -9,6 +9,13 @@
     "trace": false,
     "verbose": true
   },
+  "discovery": {
+    "use_cache": true,
+    "trust_cache_without_probe": true,
+    "cache_path": "",
+    "init_timeout_seconds": 0.25,
+    "probe_timeout_seconds": 0.2
+  },
   "on": {
     "brightness": 100,
     "color": "#ffffff",
