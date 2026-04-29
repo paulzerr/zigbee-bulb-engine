@@ -1,0 +1,37 @@
+{
+  "engine": {
+    "database_path": "",
+    "serial_port": "auto",
+    "match_text": "",
+    "target_ieee": "",
+    "baudrate": 115200,
+    "ota_enabled": false,
+    "trace": false,
+    "verbose": true
+  },
+  "on": {
+    "brightness": 100,
+    "color": "#ffffff",
+    "transition_seconds": 0.1,
+    "fast": false,
+    "retries": 5,
+    "retry_delay": 2.0
+  },
+  "off": {
+    "transition_seconds": 0.1,
+    "fast": false,
+    "retries": 5,
+    "retry_delay": 2.0
+  },
+  "blink": {
+    "brightness": 30,
+    "color": "#ff0000",
+    "repeats": 3,
+    "on_time": 2.0,
+    "off_time": 2.0,
+    "transition_seconds": 0.1,
+    "fast": false,
+    "retries": 5,
+    "retry_delay": 2.0
+  }
+}

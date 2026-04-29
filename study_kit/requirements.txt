@@ -1,0 +1,4 @@
+zigpy
+zigpy-znp
+pyserial
+PyYAML

@@ -1,0 +1,16 @@
+radio:
+  serial_port: "auto"
+  serial_glob: "/dev/serial/by-id/*Sonoff*Zigbee*"
+  baudrate: 115200
+  ota_enabled: false
+
+zigpy:
+  database_path: "./zigpy.db"
+  allow_auto_form: false
+  permit_join_on_startup: false
+
+study:
+  bulbs_inventory: "./bulbs.json"
+  log_dir: "./logs"
+  probe_timeout_seconds: 30
+  schedule: []

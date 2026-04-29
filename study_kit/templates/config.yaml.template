@@ -1,0 +1,39 @@
+radio:
+  serial_port: "auto"
+  serial_glob: "/dev/serial/by-id/*Sonoff*Zigbee*"
+  baudrate: 115200
+  ota_enabled: false
+
+zigpy:
+  database_path: "/home/participant/study_app/zigpy.db"
+  allow_auto_form: false
+  permit_join_on_startup: false
+
+study:
+  bulbs_inventory: "/home/participant/study_app/bulbs.json"
+  log_dir: "/home/participant/study_app/logs"
+  probe_timeout_seconds: 30
+
+  # Optional runtime schedule. Leave empty [] for probe-only startup checks.
+  schedule:
+    - action: "turn_on"
+      brightness: 180
+      hue: 35
+      saturation: 190
+      transition_seconds: 1.0
+      fast: true
+
+    - action: "sleep"
+      seconds: 300
+
+    - action: "set_brightness"
+      level: 25
+      transition_seconds: 900
+      fast: true
+
+    - action: "sleep"
+      seconds: 900
+
+    - action: "turn_off"
+      transition_seconds: 2.0
+      fast: true
