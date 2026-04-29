@@ -1,4 +1,4 @@
-from .bulb_engine import Bulb, BulbEngine, bulb_engine
+from .bulb_engine import Bulb, BulbEngine, BulbEngineUserError, bulb_engine
 from .pairing import pair_bulb
 from .study_paths import (
     BULB_ENGINE_DEFAULTS_PATH,
@@ -13,6 +13,7 @@ from .study_paths import (
 __all__ = [
     "Bulb",
     "BulbEngine",
+    "BulbEngineUserError",
     "bulb_engine",
     "pair_bulb",
     "RUNTIME_ASSETS_DIR",

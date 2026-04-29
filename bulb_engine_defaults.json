@@ -7,7 +7,7 @@
     "baudrate": 115200,
     "ota_enabled": false,
     "trace": false,
-    "verbose": true
+    "verbose": false
   },
   "discovery": {
     "use_cache": true,
